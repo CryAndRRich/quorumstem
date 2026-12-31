@@ -1,0 +1,11 @@
+# data, tables, weights and logs, in case FORWOOD_ROOT is set to this folder
+/input/
+/work/
+/out/
+/toy/
+
+# environment, caches
+/env/
+__pycache__/
+.ruff_cache/
+.DS_Store
